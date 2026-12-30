@@ -46,3 +46,19 @@ test('plan names the problems in a bad brief and exits with an error', (t) => {
   assert.match(result.stderr, /"offer" needs some text/);
   assert.equal(existsSync(join(dir, 'plan.md')), false);
 });
+
+test('generate without --yes shows the cost, sends nothing and needs no key', (t) => {
+  const { dir, brief } = tempBrief(t);
+  const result = run('generate.js', [brief]);
+  assert.equal(result.status, 0, result.stderr);
+  assert.match(result.stdout, /3 clips to make: 17 s of video, about \$1\.37/);
+  assert.match(result.stdout, /Nothing was sent/);
+  assert.equal(existsSync(join(dir, 'clips')), false);
+});
+
+test('generate --yes without keys stops and explains what to set', (t) => {
+  const { brief } = tempBrief(t);
+  const result = run('generate.js', [brief, '--yes']);
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /HF_API_KEY_ID and HF_API_KEY_SECRET/);
+});
