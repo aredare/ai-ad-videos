@@ -1,0 +1,25 @@
+{
+  "id": "seasonal-offer",
+  "name": "Seasonal offer",
+  "use_when": "A shop or service runs a deal tied to a season or holiday.",
+  "shots": [
+    {
+      "name": "The season",
+      "purpose": "Sets the season, so the offer feels timely.",
+      "prompt": "Wide shot of the street outside a {business.kind}, with the season clear in the weather, the light and the trees. The camera drifts slowly toward the shop's front window.",
+      "on_screen_text": "{product}"
+    },
+    {
+      "name": "The work",
+      "purpose": "Shows what the offer pays for.",
+      "prompt": "Medium close-up inside a {business.kind}: {product_visual}. Skilled, unhurried hands at work under practical shop lighting, with the work filling the center of the frame.",
+      "on_screen_text": "{offer}"
+    },
+    {
+      "name": "The result",
+      "purpose": "Shows a happy customer with the result.",
+      "prompt": "Outside a {business.kind}, {audience} collects the finished work, looks pleased and heads off down the street. Handheld medium shot, candid and unposed.",
+      "on_screen_text": "{business.name}"
+    }
+  ]
+}

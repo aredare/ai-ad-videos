@@ -1,0 +1,16 @@
+{
+  "invented": true,
+  "business": {
+    "name": "Marigold Corner Café",
+    "kind": "neighborhood café and bakery",
+    "website": "marigoldcorner.example"
+  },
+  "template": "new-menu-item",
+  "product": "Brown-butter pumpkin loaf",
+  "product_visual": "a thick slice of pumpkin loaf with a crackled sugar top on a small white plate",
+  "offer": "Half price with any coffee before 10 a.m.",
+  "audience": "a commuter in their 30s grabbing breakfast on the way to work",
+  "call_to_action": "Order at the counter or ahead online",
+  "look": "warm early-morning light through big front windows, wooden counters, a little steam in the air",
+  "length_seconds": 20
+}

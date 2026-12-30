@@ -1,0 +1,16 @@
+{
+  "invented": true,
+  "business": {
+    "name": "Petal Street Flowers",
+    "kind": "flower shop",
+    "website": "petalstreetflowers.example"
+  },
+  "template": "grand-opening",
+  "product": "Fresh market bouquets",
+  "product_visual": "a hand-tied bouquet of ranunculus, tulips and eucalyptus wrapped in brown paper",
+  "offer": "A free stem for every visitor on opening weekend",
+  "audience": "a young parent with a toddler stopping by on a Saturday morning",
+  "call_to_action": "Visit us on opening weekend",
+  "look": "soft overcast daylight, white walls, galvanized buckets of flowers along the floor",
+  "length_seconds": 30
+}
