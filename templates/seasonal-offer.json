@@ -18,7 +18,7 @@
     {
       "name": "The result",
       "purpose": "Shows a happy customer with the result.",
-      "prompt": "Outside a {business.kind}, {audience} collects the finished work, looks pleased and heads off down the street. Handheld medium shot, candid and unposed.",
+      "prompt": "Outside a {business.kind}: {audience} collects the finished work, looks pleased and heads off down the street. Handheld medium shot, candid and unposed.",
       "on_screen_text": "{business.name}"
     }
   ]

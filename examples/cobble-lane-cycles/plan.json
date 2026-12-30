@@ -1,0 +1,67 @@
+{
+  "business": "Cobble Lane Cycles",
+  "invented": true,
+  "template": {
+    "id": "seasonal-offer",
+    "name": "Seasonal offer"
+  },
+  "product": "Spring tune-up",
+  "offer": "$20 off every tune-up through April",
+  "audience": "a weekend rider in their 40s getting their bike out of winter storage",
+  "length_seconds": 15,
+  "model": "bytedance/seedance-2.0/text-to-video",
+  "shots": [
+    {
+      "number": 1,
+      "name": "The season",
+      "purpose": "Sets the season, so the offer feels timely.",
+      "seconds": 4,
+      "on_screen_text": "Spring tune-up",
+      "request": {
+        "prompt": "Wide shot of the street outside a small bike repair shop, with the season clear in the weather, the light and the trees. The camera drifts slowly toward the shop's front window. Setting and mood: bright spring morning, wet pavement drying in the sun, blossom on the street trees. Vertical 9:16 frame, with the subject in the center and clear space at the top and bottom for captions. Photorealistic, natural color. No text, letters, logos, signs with words, captions or watermarks anywhere in the frame.",
+        "duration": 4,
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "generate_audio": false
+      }
+    },
+    {
+      "number": 2,
+      "name": "The work",
+      "purpose": "Shows what the offer pays for.",
+      "seconds": 4,
+      "on_screen_text": "$20 off every tune-up through April",
+      "request": {
+        "prompt": "Medium close-up inside a small bike repair shop: a commuter bike on a repair stand having its chain cleaned and its gears adjusted. Skilled, unhurried hands at work under practical shop lighting, with the work filling the center of the frame. Setting and mood: bright spring morning, wet pavement drying in the sun, blossom on the street trees. Vertical 9:16 frame, with the subject in the center and clear space at the top and bottom for captions. Photorealistic, natural color. No text, letters, logos, signs with words, captions or watermarks anywhere in the frame.",
+        "duration": 4,
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "generate_audio": false
+      }
+    },
+    {
+      "number": 3,
+      "name": "The result",
+      "purpose": "Shows a happy customer with the result.",
+      "seconds": 4,
+      "on_screen_text": "Cobble Lane Cycles",
+      "request": {
+        "prompt": "Outside a small bike repair shop: a weekend rider in their 40s getting their bike out of winter storage collects the finished work, looks pleased and heads off down the street. Handheld medium shot, candid and unposed. Setting and mood: bright spring morning, wet pavement drying in the sun, blossom on the street trees. Vertical 9:16 frame, with the subject in the center and clear space at the top and bottom for captions. Photorealistic, natural color. No text, letters, logos, signs with words, captions or watermarks anywhere in the frame.",
+        "duration": 4,
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "generate_audio": false
+      }
+    }
+  ],
+  "end_card": {
+    "seconds": 3,
+    "lines": [
+      "Cobble Lane Cycles",
+      "Book a tune-up slot online",
+      "cobblelanecycles.example"
+    ]
+  },
+  "generated_seconds": 12,
+  "estimated_cost_usd": 0.96
+}

@@ -6,7 +6,7 @@
     {
       "name": "Finishing touch",
       "purpose": "Stops the scroll in the first two seconds.",
-      "prompt": "Extreme close-up behind the counter of a {business.kind}: hands put the finishing touch on {product_visual}, such as a final garnish, pour or dusting. Slow motion, shallow depth of field.",
+      "prompt": "Extreme close-up behind the counter of a {business.kind}: hands add a final garnish, pour or dusting to {product_visual}. Slow motion, shallow depth of field.",
       "on_screen_text": "New at {business.name}"
     },
     {
@@ -18,7 +18,7 @@
     {
       "name": "First taste",
       "purpose": "Shows a customer enjoying it.",
-      "prompt": "Handheld medium close-up of {audience} taking a first taste of {product_visual} at a table in a {business.kind}, then smiling. Candid and unposed.",
+      "prompt": "Handheld medium close-up at a table in a {business.kind}: {audience} takes a first taste of {product_visual}, then smiles. Candid and unposed.",
       "on_screen_text": "{offer}"
     }
   ]

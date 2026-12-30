@@ -1,0 +1,67 @@
+{
+  "business": "Petal Street Flowers",
+  "invented": true,
+  "template": {
+    "id": "grand-opening",
+    "name": "Grand opening"
+  },
+  "product": "Fresh market bouquets",
+  "offer": "A free stem for every visitor on opening weekend",
+  "audience": "a young parent with a toddler stopping by on a Saturday morning",
+  "length_seconds": 30,
+  "model": "bytedance/seedance-2.0/text-to-video",
+  "shots": [
+    {
+      "number": 1,
+      "name": "Doors open",
+      "purpose": "Announces that the doors are open.",
+      "seconds": 9,
+      "on_screen_text": "Now open",
+      "request": {
+        "prompt": "Early morning outside a new flower shop: the front door unlocks and the lights inside switch on one row at a time. Static shot from the sidewalk, then a slow push toward the door. Setting and mood: soft overcast daylight, white walls, galvanized buckets of flowers along the floor. Vertical 9:16 frame, with the subject in the center and clear space at the top and bottom for captions. Photorealistic, natural color. No text, letters, logos, signs with words, captions or watermarks anywhere in the frame.",
+        "duration": 9,
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "generate_audio": false
+      }
+    },
+    {
+      "number": 2,
+      "name": "First look",
+      "purpose": "Gives people a first look inside.",
+      "seconds": 9,
+      "on_screen_text": "Fresh market bouquets",
+      "request": {
+        "prompt": "Smooth walk-through of a new flower shop, gliding past the shelves and the counter and coming to rest on a hand-tied bouquet of ranunculus, tulips and eucalyptus wrapped in brown paper. Setting and mood: soft overcast daylight, white walls, galvanized buckets of flowers along the floor. Vertical 9:16 frame, with the subject in the center and clear space at the top and bottom for captions. Photorealistic, natural color. No text, letters, logos, signs with words, captions or watermarks anywhere in the frame.",
+        "duration": 9,
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "generate_audio": false
+      }
+    },
+    {
+      "number": 3,
+      "name": "Welcome",
+      "purpose": "Shows the welcome a visitor gets.",
+      "seconds": 9,
+      "on_screen_text": "A free stem for every visitor on opening weekend",
+      "request": {
+        "prompt": "At the counter of a new flower shop on opening day, a staff member greets a young parent with a toddler stopping by on a Saturday morning and hands over a hand-tied bouquet of ranunculus, tulips and eucalyptus wrapped in brown paper. Warm, candid medium shot. Setting and mood: soft overcast daylight, white walls, galvanized buckets of flowers along the floor. Vertical 9:16 frame, with the subject in the center and clear space at the top and bottom for captions. Photorealistic, natural color. No text, letters, logos, signs with words, captions or watermarks anywhere in the frame.",
+        "duration": 9,
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "generate_audio": false
+      }
+    }
+  ],
+  "end_card": {
+    "seconds": 3,
+    "lines": [
+      "Petal Street Flowers",
+      "Visit us on opening weekend",
+      "petalstreetflowers.example"
+    ]
+  },
+  "generated_seconds": 27,
+  "estimated_cost_usd": 2.17
+}

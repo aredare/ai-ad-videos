@@ -1,0 +1,67 @@
+{
+  "business": "Marigold Corner Café",
+  "invented": true,
+  "template": {
+    "id": "new-menu-item",
+    "name": "New menu item"
+  },
+  "product": "Brown-butter pumpkin loaf",
+  "offer": "Half price with any coffee before 10 a.m.",
+  "audience": "a commuter in their 30s grabbing breakfast on the way to work",
+  "length_seconds": 20,
+  "model": "bytedance/seedance-2.0/text-to-video",
+  "shots": [
+    {
+      "number": 1,
+      "name": "Finishing touch",
+      "purpose": "Stops the scroll in the first two seconds.",
+      "seconds": 5,
+      "on_screen_text": "New at Marigold Corner Café",
+      "request": {
+        "prompt": "Extreme close-up behind the counter of a neighborhood café and bakery: hands add a final garnish, pour or dusting to a thick slice of pumpkin loaf with a crackled sugar top on a small white plate. Slow motion, shallow depth of field. Setting and mood: warm early-morning light through big front windows, wooden counters, a little steam in the air. Vertical 9:16 frame, with the subject in the center and clear space at the top and bottom for captions. Photorealistic, natural color. No text, letters, logos, signs with words, captions or watermarks anywhere in the frame.",
+        "duration": 5,
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "generate_audio": false
+      }
+    },
+    {
+      "number": 2,
+      "name": "Close-up",
+      "purpose": "Shows the new item up close, so people can almost taste it.",
+      "seconds": 6,
+      "on_screen_text": "Brown-butter pumpkin loaf",
+      "request": {
+        "prompt": "Slow push-in on a thick slice of pumpkin loaf with a crackled sugar top on a small white plate, set down on the counter of a neighborhood café and bakery. The camera turns a quarter circle around it to show its texture, with it filling the center of the frame. Setting and mood: warm early-morning light through big front windows, wooden counters, a little steam in the air. Vertical 9:16 frame, with the subject in the center and clear space at the top and bottom for captions. Photorealistic, natural color. No text, letters, logos, signs with words, captions or watermarks anywhere in the frame.",
+        "duration": 6,
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "generate_audio": false
+      }
+    },
+    {
+      "number": 3,
+      "name": "First taste",
+      "purpose": "Shows a customer enjoying it.",
+      "seconds": 6,
+      "on_screen_text": "Half price with any coffee before 10 a.m.",
+      "request": {
+        "prompt": "Handheld medium close-up at a table in a neighborhood café and bakery: a commuter in their 30s grabbing breakfast on the way to work takes a first taste of a thick slice of pumpkin loaf with a crackled sugar top on a small white plate, then smiles. Candid and unposed. Setting and mood: warm early-morning light through big front windows, wooden counters, a little steam in the air. Vertical 9:16 frame, with the subject in the center and clear space at the top and bottom for captions. Photorealistic, natural color. No text, letters, logos, signs with words, captions or watermarks anywhere in the frame.",
+        "duration": 6,
+        "aspect_ratio": "9:16",
+        "resolution": "720p",
+        "generate_audio": false
+      }
+    }
+  ],
+  "end_card": {
+    "seconds": 3,
+    "lines": [
+      "Marigold Corner Café",
+      "Order at the counter or ahead online",
+      "marigoldcorner.example"
+    ]
+  },
+  "generated_seconds": 17,
+  "estimated_cost_usd": 1.37
+}
