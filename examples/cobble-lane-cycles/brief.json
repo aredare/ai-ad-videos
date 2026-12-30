@@ -1,0 +1,16 @@
+{
+  "invented": true,
+  "business": {
+    "name": "Cobble Lane Cycles",
+    "kind": "small bike repair shop",
+    "website": "cobblelanecycles.example"
+  },
+  "template": "seasonal-offer",
+  "product": "Spring tune-up",
+  "product_visual": "a commuter bike on a repair stand having its chain cleaned and its gears adjusted",
+  "offer": "$20 off every tune-up through April",
+  "audience": "a weekend rider in their 40s getting their bike out of winter storage",
+  "call_to_action": "Book a tune-up slot online",
+  "look": "bright spring morning, wet pavement drying in the sun, blossom on the street trees",
+  "length_seconds": 15
+}

@@ -1,0 +1,16 @@
+{
+  "name": "ai-ad-videos",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Turn a short ad brief into a shot list and ready-to-paste Higgsfield prompts for a vertical small-business video ad.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\"",
+    "plan": "node scripts/plan.js",
+    "generate": "node scripts/generate.js"
+  }
+}

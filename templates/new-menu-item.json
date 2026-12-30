@@ -1,0 +1,25 @@
+{
+  "id": "new-menu-item",
+  "name": "New menu item",
+  "use_when": "A café, bakery or restaurant adds a new dish or drink.",
+  "shots": [
+    {
+      "name": "Finishing touch",
+      "purpose": "Stops the scroll in the first two seconds.",
+      "prompt": "Extreme close-up behind the counter of a {business.kind}: hands add a final garnish, pour or dusting to {product_visual}. Slow motion, shallow depth of field.",
+      "on_screen_text": "New at {business.name}"
+    },
+    {
+      "name": "Close-up",
+      "purpose": "Shows the new item up close, so people can almost taste it.",
+      "prompt": "Slow push-in on {product_visual}, set down on the counter of a {business.kind}. The camera turns a quarter circle around it to show its texture, with it filling the center of the frame.",
+      "on_screen_text": "{product}"
+    },
+    {
+      "name": "First taste",
+      "purpose": "Shows a customer enjoying it.",
+      "prompt": "Handheld medium close-up at a table in a {business.kind}: {audience} takes a first taste of {product_visual}, then smiles. Candid and unposed.",
+      "on_screen_text": "{offer}"
+    }
+  ]
+}

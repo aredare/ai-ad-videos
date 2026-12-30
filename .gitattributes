@@ -1,0 +1,2 @@
+# The tool writes LF line endings, so check text files out with LF on every OS.
+* text=auto eol=lf

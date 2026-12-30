@@ -1,0 +1,25 @@
+{
+  "id": "grand-opening",
+  "name": "Grand opening",
+  "use_when": "A new shop, café or studio opens its doors.",
+  "shots": [
+    {
+      "name": "Doors open",
+      "purpose": "Announces that the doors are open.",
+      "prompt": "Early morning outside a new {business.kind}: the front door unlocks and the lights inside switch on one row at a time. Static shot from the sidewalk, then a slow push toward the door.",
+      "on_screen_text": "Now open"
+    },
+    {
+      "name": "First look",
+      "purpose": "Gives people a first look inside.",
+      "prompt": "Smooth walk-through of a new {business.kind}, gliding past the shelves and the counter and coming to rest on {product_visual}.",
+      "on_screen_text": "{product}"
+    },
+    {
+      "name": "Welcome",
+      "purpose": "Shows the welcome a visitor gets.",
+      "prompt": "At the counter of a new {business.kind} on opening day, a staff member greets {audience} and hands over {product_visual}. Warm, candid medium shot.",
+      "on_screen_text": "{offer}"
+    }
+  ]
+}
